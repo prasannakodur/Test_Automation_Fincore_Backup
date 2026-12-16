@@ -9,3 +9,7 @@ pytest-html==4.1.1
 pytest-bdd>=6                     # replace with the == version from a working pip freeze
 requests>=2
 pytest-playwright                 # replace with the == version from a working pip freeze
+
+
+
+
