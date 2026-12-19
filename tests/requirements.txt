@@ -1,0 +1,15 @@
+
+# UC0: test tools for UC1-UC5. Install into pipeline/venv.
+-r ../pipeline/requirements.txt   # pyspark 3.4.1, GX 0.18.8, pandas, numpy, psycopg2, dotenv
+-r ../data/requirements.txt       # Faker 22.0.0
+great-expectations==0.18.8        # never 1.x
+sqlalchemy>=2.0,<2.1
+pytest==7.4.4
+pytest-html==4.1.1
+pytest-bdd>=6                     # replace with the == version from a working pip freeze
+requests>=2
+pytest-playwright                 # replace with the == version from a working pip freeze
+
+
+
+
